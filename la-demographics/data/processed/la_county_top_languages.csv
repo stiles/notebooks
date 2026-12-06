@@ -1,0 +1,11 @@
+rank,language,label,speakers,pct_of_pop,limited_eng,pct_limited_eng
+1,spanish,Spanish Speakers,3517668.0,37.7,1444059.0,41.1
+2,tagalog,Tagalog Speakers,178320.0,1.9,51328.0,28.8
+3,armenian,Armenian Speakers,174250.0,1.9,75810.0,43.5
+4,chinese,Chinese Speakers,163104.0,1.7,94552.0,58.0
+5,korean,Korean Speakers,151052.0,1.6,85967.0,56.9
+6,mandarin,Mandarin Speakers,110308.0,1.2,59575.0,54.0
+7,cantonese,Cantonese Speakers,75476.0,0.8,44356.0,58.8
+8,vietnamese,Vietnamese Speakers,74677.0,0.8,45098.0,60.4
+9,farsi,Farsi Speakers,68894.0,0.7,26157.0,38.0
+10,russian,Russian Speakers,48220.0,0.5,20747.0,43.0
